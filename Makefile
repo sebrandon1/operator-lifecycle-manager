@@ -31,7 +31,7 @@ GINKGO := go tool ginkgo
 # Target environment and Dependencies #
 
 # Cert-manager version - update this for new releases
-CERT_MANAGER_VERSION ?= v1.18.2
+CERT_MANAGER_VERSION ?= v1.21.3
 
 # Cert-manager deployment timeout
 CERT_MANAGER_TIMEOUT ?= 120s
